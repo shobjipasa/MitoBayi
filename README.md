@@ -2,9 +2,16 @@
 An AI-powered Bangla Financial Coach For Income-Constrained Households &amp; Young Earners.
 
 
-AI Tools Used:
-1. Frontend: claude code,gemini(prompt),perplexity(prompt).
-2. Video: claude code.
-3. Image Generation: lovable.
-4. presentation: claude code(prompt).
-   
+## AI Tools & APIs Disclosure
+
+**AI APIs / models used by the app**
+- [Gemini API / Claude API / other]: powers the Bangla financial coaching chat
+
+**AI tools used during development**
+- Claude Code: frontend code and video production
+- Gemini: prompts for frontend design ideas
+- Perplexity: research and prompts for frontend
+- Lovable: image generation
+- Claude Code: drafting the presentation
+
+All AI-generated output was reviewed and edited by the author.
